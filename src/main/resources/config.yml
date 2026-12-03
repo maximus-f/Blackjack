@@ -55,6 +55,9 @@ double-down-overflow: false
 # Disable the change bet buttons? (Players cannot change their amount in the bet)
 enable-change-bet: true
 
+# Symbol shown before the bet amount in the results menu. Use "" to hide it.
+currency-symbol: "$"
+
 # One user requested this, basically, it'll run the specified command below when each round of blackjack starts. If you want
 # to use this, then set the below to 'true' and specify your command.
 custom-command: false
